@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+
+    android:orientation="vertical"
+
+    android:padding="24dp"
+
+    android:background="#0D1117">
+
+    <TextView
+        android:id="@+id/userText"
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+
+        android:text="Hola"
+
+        android:textColor="#FFFFFF"
+
+        android:textSize="22sp"
+
+        android:textStyle="bold"
+
+        android:layout_marginTop="12dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+
+        android:text="Tus notas privadas están protegidas"
+
+        android:textColor="#8B949E"
+
+        android:textSize="15sp"
+
+        android:layout_marginTop="4dp"
+
+        android:layout_marginBottom="20dp"/>
+
+    <EditText
+        android:id="@+id/noteEditText"
+
+        android:layout_width="match_parent"
+
+        android:layout_height="140dp"
+
+        android:hint="Escribe una nueva nota..."
+
+        android:gravity="top"
+
+        android:background="#161B22"
+
+        android:textColor="#FFFFFF"
+
+        android:textColorHint="#8B949E"
+
+        android:padding="18dp"
+
+        android:inputType="textMultiLine"
+
+        android:scrollbars="vertical"/>
+
+    <Button
+        android:id="@+id/saveNoteButton"
+
+        android:layout_width="match_parent"
+
+        android:layout_height="wrap_content"
+
+        android:text="Guardar nota"
+
+        android:textStyle="bold"
+
+        android:textColor="#FFFFFF"
+
+        android:backgroundTint="#238636"
+
+        android:layout_marginTop="18dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+
+        android:text="Notas guardadas"
+
+        android:textColor="#FFFFFF"
+
+        android:textSize="18sp"
+
+        android:textStyle="bold"
+
+        android:layout_marginTop="24dp"
+
+        android:layout_marginBottom="10dp"/>
+
+    <ListView
+        android:id="@+id/notesListView"
+
+        android:layout_width="match_parent"
+
+        android:layout_height="0dp"
+
+        android:layout_weight="1"
+
+        android:background="#161B22"
+
+        android:padding="8dp"
+
+        android:divider="#0D1117"
+
+        android:dividerHeight="10dp"/>
+
+</LinearLayout>

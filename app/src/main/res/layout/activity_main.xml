@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+
+    android:background="#020817">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:orientation="vertical"
+
+        android:gravity="center_horizontal"
+
+        android:padding="32dp">
+
+        <ImageView
+            android:layout_width="140dp"
+            android:layout_height="140dp"
+
+            android:layout_marginTop="40dp"
+
+            android:src="@mipmap/ic_launcher"
+
+            android:contentDescription="Logo"/>
+
+        <TextView
+            android:id="@+id/titleText"
+
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            android:text="Private Notes"
+
+            android:textColor="#FFFFFF"
+
+            android:textSize="42sp"
+
+            android:textStyle="bold"
+
+            android:layout_marginTop="24dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            android:text="Protege tus notas personales"
+
+            android:textColor="#8B949E"
+
+            android:textSize="18sp"
+
+            android:layout_marginTop="8dp"
+
+            android:layout_marginBottom="40dp"/>
+
+        <EditText
+            android:id="@+id/emailEditText"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="60dp"
+
+            android:hint="Usuario"
+
+            android:textColor="#FFFFFF"
+
+            android:textColorHint="#8B949E"
+
+            android:background="#161B22"
+
+            android:padding="18dp"
+
+            android:textSize="16sp"
+
+            android:layout_marginBottom="18dp"/>
+
+        <EditText
+            android:id="@+id/passwordEditText"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="60dp"
+
+            android:hint="Contraseña"
+
+            android:inputType="textPassword"
+
+            android:textColor="#FFFFFF"
+
+            android:textColorHint="#8B949E"
+
+            android:background="#161B22"
+
+            android:padding="18dp"
+
+            android:textSize="16sp"
+
+            android:layout_marginBottom="28dp"/>
+
+        <Button
+            android:id="@+id/loginButton"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="60dp"
+
+            android:text="INGRESAR"
+
+            android:textStyle="bold"
+
+            android:textColor="#FFFFFF"
+
+            android:textSize="16sp"
+
+            android:backgroundTint="#238636"
+
+            android:layout_marginBottom="16dp"/>
+
+        <Button
+            android:id="@+id/registerButton"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="60dp"
+
+            android:text="CREAR CUENTA"
+
+            android:textStyle="bold"
+
+            android:textColor="#FFFFFF"
+
+            android:textSize="16sp"
+
+            android:backgroundTint="#1F6FEB"/>
+    </LinearLayout>
+
+</ScrollView>
